@@ -7,6 +7,10 @@ L'obbiettivo principale di questo progetto è quello di svolgerlo al meglio, con
 Durante lo studio e la pianificazione del progetto, bisogna prima di tutto valutare i rischi e i pericoli ai quali si può andare incontro (meglio prevenire che curare!).
 Successivamente si passerà alla valutazione delle possibilità fisiche ed economiche di realizzare il progetto.
 
+Generalmente un problema verificato e risolto in anticipo costa circa 1/10 in termini di risorse e tempo rispetto a quanto costerebbe doverlo risolvere a posteriori.
+
+
+
 
 
 
