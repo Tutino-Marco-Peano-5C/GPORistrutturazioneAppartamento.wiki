@@ -2,5 +2,12 @@ Benvenuto.
 In questa Wiki troverai tutte le informazioni necessarie per intraprendere il progetto di ristrutturazione del tuo appartamento.
 
 Durante gli studi presso la scuola ITIS G.Peano ho avuto modo di approfondire al meglio il funzionamento della gestione di un progetto.
-L'obbiettivo principale di questo progetto è quello di svolgerlo al meglio, con una maggiore possibilità di successo e di soddisfazione da parte tua.
+L'obbiettivo principale di questo progetto è quello di svolgerlo al meglio, con una maggiore possibilità di successo e di soddisfazione da parte propria.
+
+Durante lo studio e la pianificazione del progetto, bisogna prima di tutto valutare i rischi e i pericoli ai quali si può andare incontro (meglio prevenire che curare!).
+Successivamente si passerà alla valutazione delle possibilità fisiche ed economiche di realizzare il progetto.
+
+
+
+
 
