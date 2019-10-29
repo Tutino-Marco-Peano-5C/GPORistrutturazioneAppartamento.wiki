@@ -9,6 +9,7 @@ Successivamente si passerà alla valutazione delle possibilità fisiche ed econo
 
 Generalmente un problema verificato e risolto in anticipo costa circa 1/10 in termini di risorse e tempo rispetto a quanto costerebbe doverlo risolvere a posteriori.
 
+Il primo documento che viene redatto per la realizzazione di un progetto 
 
 
 
