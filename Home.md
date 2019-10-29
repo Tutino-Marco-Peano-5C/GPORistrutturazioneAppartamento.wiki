@@ -9,7 +9,8 @@ Successivamente si passerà alla valutazione delle possibilità fisiche ed econo
 
 Generalmente un problema verificato e risolto in anticipo costa circa 1/10 in termini di risorse e tempo rispetto a quanto costerebbe doverlo risolvere a posteriori.
 
-Il primo documento che viene redatto per la realizzazione di un progetto 
+Il primo documento che viene redatto per la realizzazione di un progetto è il [Project Charter](https://github.com/Tutino-Marco-Peano-5C/GPORistrutturazioneAppartamento/wiki/Project-Charter). 
+Questo documento aiuta il Project Manager a pensare in maniera orinata e completa a tutti gli aspetti che devono essere affrontati. Inoltre serve per stabilire la comunicazione tra tutte le persone facenti parte del progetto.
 
 
 
