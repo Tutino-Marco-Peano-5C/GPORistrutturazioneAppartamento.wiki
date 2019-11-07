@@ -87,4 +87,22 @@ La WBS è la parte piu' importante della definizione dell'ambito, in cui si sudd
 # Piano dei costi
 Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
 
+***
+
+# Procedure di verifica dell'avanzamento dei lavori 
+Si identificano le seguenti MILE STONE:
+* Proposte dell'architetto
+* Scelta del progetto da realizzare
+* Rilascio permessi condominio e comune
+* Inizio lavori
+* Completamento Demolizione
+* Completamento tubature
+* Completamento Impianto elettrico
+* Completamento Muri
+* Cucina Installata
+* Completamento stesura pavimento
+* Completamento installazione porte e finestre
+* Completamento installazione Accessori
+
+
 
