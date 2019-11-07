@@ -67,3 +67,4 @@ La WBS è la parte piu' importante della definizione dell'ambito, in cui si sudd
 ***
 
 ### Schema WBS
+![](https://github.com/Tutino-Marco-Peano-5C/GPORistrutturazioneAppartamento/blob/master/gpoo.jpg)
