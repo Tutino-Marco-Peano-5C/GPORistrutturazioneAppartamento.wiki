@@ -82,3 +82,9 @@ La WBS è la parte piu' importante della definizione dell'ambito, in cui si sudd
 # Piano logico temporale
 ![](https://user-images.githubusercontent.com/56297329/67747425-f5bdc000-fa28-11e9-9197-73491f67dfad.png)
 
+***
+
+# Piano dei costi
+Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
+
+
