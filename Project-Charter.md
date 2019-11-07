@@ -11,6 +11,9 @@ Inoltre vorrei ottimizzare gli spazi. Avrei bisogno dello spazio per creare un p
 * Spazio per gli ospiti 
 
 # Obbiettivi del progetto 
+
+***
+
 * Open-Space cucina+salotto
 * Bagno con box vasca+doccia
 * Arredamento moderno 
@@ -27,3 +30,16 @@ Inoltre vorrei ottimizzare gli spazi. Avrei bisogno dello spazio per creare un p
 * A = Achievable (Raggiungibile) Resta coi piedi per terra, il tuo progetto deve essere realistico e commisurato alle risorse e alle capacità di cui disponi;
 * R = Realistic (Realistico) Prima di impiegare, tempo, risorse e denaro, valuta se ne valga davvero la pena, analizzando attentamente i rapporto costi/benefici del progetto che stai per intraprendere;
 * T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
+
+# STAKEHOLDERs 
+Gli STAKEHOLDERs sono gli attori principali del progetto, con il ruolo che ricoprono
+
+***
+
+* Committente: Tutino Marco
+* Project Manager : Tutino Marco
+* Architetto : Studio Rossi Settimo T.Se
+* Azienda Edile : Ristrutturazioni Torino Srl
+* Finanziatori : Me, Genitori, Banca
+* Permessi : Comune di Settimo T.Se, Condominio
+* Disturbati : Condomini
