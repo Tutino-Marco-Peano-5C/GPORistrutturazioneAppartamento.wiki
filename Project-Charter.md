@@ -52,6 +52,15 @@ L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' e
 
 ### Delimitazione dell' area:
 * NORD:   Via Roma, Quartiere Stazione
-* SUD:    Viale Piave, Quartiere Settimo Bassa 
+* SUD:    Viale Piave, zona Settimo Bassa 
 * EST:    Via Italia, Quartiere Via Milano
 * OVEST:  Via Italia, zona Piazza Campidoglio 
+
+***
+
+
+### Word Breakdown Structure
+La WBS è la parte piu' importante della definizione dell'ambito, in cui si suddividono i progetti in sottoprogetti, che a loro volta vengono suddivisi in sottoprogetti dei sotto-progetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.
+
+
+
