@@ -64,4 +64,6 @@ La WBS è la parte piu' importante della definizione dell'ambito, in cui si sudd
 
 ![](https://user-images.githubusercontent.com/56297329/66914881-08db9380-f018-11e9-8210-3bcd12f93ebe.png)
 
+***
 
+### Schema WBS
