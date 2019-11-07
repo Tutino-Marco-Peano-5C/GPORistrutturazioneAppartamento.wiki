@@ -7,4 +7,16 @@ Inoltre vorrei ottimizzare gli spazi. Avrei bisogno dello spazio per creare un p
 # Benefici attesi dalla realizzazione del progetto 
 * Ottimizzazione degli spazi
 * Creazione di uno studio
-* 
+* Ambiente luminoso e accogliente
+* Spazio per gli ospiti 
+
+# Obbiettivi del progetto 
+* Open-Space cucina+salotto
+* Bagno con box vasca+doccia
+* Arredamento moderno 
+* Camera da letto (min. 2 posti)
+* Studio annesso alla camera
+* Impianto climatico (possibilmente condizionatore)
+* Tempi ottimali : 6-7 mesi
+
+
