@@ -68,3 +68,11 @@ La WBS è la parte piu' importante della definizione dell'ambito, in cui si sudd
 
 ### Schema WBS
 ![](https://github.com/Tutino-Marco-Peano-5C/GPORistrutturazioneAppartamento/blob/master/gpoo.jpg)
+
+***
+
+#Analisi dei rischi
+* sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi
+* possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far lievitare i costi e allungare i tempi
+* Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti
+* La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' accogliente 
