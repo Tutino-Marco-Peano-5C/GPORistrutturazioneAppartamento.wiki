@@ -19,4 +19,6 @@ Inoltre vorrei ottimizzare gli spazi. Avrei bisogno dello spazio per creare un p
 * Impianto climatico (possibilmente condizionatore)
 * Tempi ottimali : 6-7 mesi
 
+***
 
+### Legenda degli obbiettivi
