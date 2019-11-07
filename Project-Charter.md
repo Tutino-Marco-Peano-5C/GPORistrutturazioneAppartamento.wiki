@@ -71,7 +71,7 @@ La WBS è la parte piu' importante della definizione dell'ambito, in cui si sudd
 
 ***
 
-#Analisi dei rischi
+# Analisi dei rischi
 * sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi
 * possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far lievitare i costi e allungare i tempi
 * Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti
