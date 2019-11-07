@@ -43,3 +43,9 @@ Gli STAKEHOLDERs sono gli attori principali del progetto, con il ruolo che ricop
 * Finanziatori : Me, Genitori, Banca
 * Permessi : Comune di Settimo T.Se, Condominio
 * Disturbati : Condomini
+
+# Ambito di progetto 
+L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
+
+### Delimitazione dell' area:
+* NORD: 
