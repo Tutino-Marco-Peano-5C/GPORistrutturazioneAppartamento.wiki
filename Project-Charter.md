@@ -84,8 +84,9 @@ La WBS è la parte piu' importante della definizione dell'ambito, in cui si sudd
 
 ***
 
-# Piano dei costi
-Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
+# Budget, Piano dei Costi e Preventivo 
+Il budget è la somma di denaro che il cliente ci mette a disposizione per la realizzazione del progetto, con i rischi elencati prima, si può anche incorrere in un aumento dei costi, e quindi bisogna avere un budget adatto a ciò che si vuole realizzare. 
+Il piano dei costi è una stima dei costi che la nostra attività può avere. La somma di tutti questi costi, stabilisce una cifra minima che prende il nome di preventivo.
 
 ***
 
@@ -93,12 +94,12 @@ Partendo dalla lista delle attività come definito nell'ambito del progetto, pos
 Si identificano le seguenti MILE STONE:
 * Proposte dell'architetto
 * Scelta del progetto da realizzare
-* Rilascio permessi condominio e comune
-* Inizio lavori
-* Completamento Demolizione
-* Completamento tubature
-* Completamento Impianto elettrico
-* Completamento Muri
+* Richiesta e Ottenimento dei permessi da parte del condominio e del comune
+* Inizio dei lavori
+* Completamento della demolizione vecchio appartamento
+* Completamento dell'impianto di tubature
+* Completamento dell'impianto elettrico
+* Completamento delle murature
 * Cucina Installata
 * Completamento stesura pavimento
 * Completamento installazione porte e finestre
