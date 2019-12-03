@@ -45,7 +45,7 @@ Gli STAKEHOLDERs sono gli attori principali del progetto, con il ruolo che ricop
 * Disturbati : Condomini
 
 # Ambito di progetto 
-L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
+L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Utilizziamo questo per schiarirci le idee su quali siano i confini del progetto, in modo che possano essere chiari a chiunque legga il documento, e soprattutto, agli attori del progetto.
 
 ***
 
@@ -60,7 +60,7 @@ L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' e
 
 
 ### Word Breakdown Structure
-La WBS è la parte piu' importante della definizione dell'ambito, in cui si suddividono i progetti in sottoprogetti, che a loro volta vengono suddivisi in sottoprogetti dei sotto-progetti, definenedo una struttura ad albero rovesciato le cui estremita' (foglie) sono tutte le attivita' del progetto.
+La WBS è la parte piu' importante della definizione dell'ambito, in cui si suddividono i progetti in sottoprogetti, che a loro volta vengono suddivisi in sottoprogetti dei sotto-progetti. In questo modo si definisce una struttura ad albero rovesciato con delle estremità chiamate foglie. Queste cosiddette "foglie" sono tutte le attività che vengono svolte all' interno del progetto.
 
 ![](https://user-images.githubusercontent.com/56297329/66914881-08db9380-f018-11e9-8210-3bcd12f93ebe.png)
 
@@ -72,10 +72,10 @@ La WBS è la parte piu' importante della definizione dell'ambito, in cui si sudd
 ***
 
 # Analisi dei rischi
-* sicuramente ci saranno cose a cui non ho pensato che possono poi fare lievitare i costi e allungare i tempi
-* possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far lievitare i costi e allungare i tempi
-* Architetto, azienda edile, comune e/o condominio potrebbero non generare i vari lavori in tempi dovuti
-* La qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' accogliente 
+* Un rischio importantissimo da valutare, è quello di aver dimenticato qualcosa, che potrebbe far aumentare i costi, le spese e i tempi. Questo potrebbe impossibilitarci allo svolgimento del progetto, perché potremmo andare in contro allo sforare il budget.
+* Durante la realizzazione materiale del progetto, c'è sempre il rischio che qualcosa si danneggi, un oggetto cosi come una persona. Questo è un altro rischio che potrebbe farci incorrere in un aumento dei costi e dei tempi.
+* Dobbiamo anche pensare, che le aziende su cui ci appoggeremo per la realizzazione dei lavori, potrebbero non svolgerli nei tempi da noi predisposti.
+* Un rischio a cui si andrà obbligatoriamente in contro con la fine del progetto, è quello che il risultato finale non sia di nostro gradimento.
 
 ***
 
