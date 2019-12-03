@@ -73,10 +73,11 @@ La WBS è la parte piu' importante della definizione dell'ambito, in cui si sudd
 ***
 
 # Analisi dei rischi
-* Un rischio importantissimo da valutare, è quello di aver dimenticato qualcosa, che potrebbe far aumentare i costi, le spese e i tempi. Questo potrebbe impossibilitarci allo svolgimento del progetto, perché potremmo andare in contro allo sforare il budget.
+
 * Durante la realizzazione materiale del progetto, c'è sempre il rischio che qualcosa si danneggi, un oggetto cosi come una persona. Questo è un altro rischio che potrebbe farci incorrere in un aumento dei costi e dei tempi.
-* Dobbiamo anche pensare, che le aziende su cui ci appoggeremo per la realizzazione dei lavori, potrebbero non svolgerli nei tempi da noi predisposti.
+* Un rischio importantissimo da valutare, è quello di aver dimenticato qualcosa, che potrebbe far aumentare i costi, le spese e i tempi. Questo potrebbe impossibilitarci allo svolgimento del progetto, perché potremmo andare in contro allo sforare il budget.
 * Un rischio a cui si andrà obbligatoriamente in contro con la fine del progetto, è quello che il risultato finale non sia di nostro gradimento.
+* Dobbiamo anche pensare, che le aziende su cui ci appoggeremo per la realizzazione dei lavori, potrebbero non svolgerli nei tempi da noi predisposti.
 
 ***
 
