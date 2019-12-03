@@ -21,3 +21,7 @@ Dovremmo cercare di selezionare mobili e accessori dallo stile moderno, in modo 
 
 Vogliamo creare uno studio adiacente alla proprio camera da letto, in modo da poter continuare i propri lavori a casa.
 Per fare ciò, dovremmo alzare un muro all'interno della camera da letto, che con una porta posta in questo muro, ci collegherà allo studio. 
+
+### IMPIANTO CLIMATICO 
+
+Per realizzare l'impianto di climatizzazione della casa, bisognerà affidarsi ad una ditta che si occupa di montaggi dei climatizzatori.
