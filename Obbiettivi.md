@@ -8,3 +8,16 @@ Per fare ciò, basterà semplicemente effettuare l'abbattimento di un muro che s
 Ovviamente dovremmo prima assicurarci che il tutto si possa fare in sicurezza.
 
 ### BAGNO CON BOX VASCA-DOCCIA
+
+Vogliamo effettuare l'installazione di un box nel bagno, contenente sia la doccia, che la vasca, in modo da poter  scegliere quale utilizzare a proprio piacimento.
+Per fare ciò bisognerà effettuare l'acquisto del box ed affidarsi ad un'azienda apposita specializzata nel montaggio di impianti del genere.
+
+### ARREDAMENTO MODERNO
+
+Dopo che avremmo finito di costruire l'appartamento, passeremo alla realizzazione dell' arredamento.
+Dovremmo cercare di selezionare mobili e accessori dallo stile moderno, in modo da  realizzare l'arredamento secondo i tuoi gusti.
+
+### STUDIO ANNESSO ALLA CAMERA
+
+Vogliamo creare uno studio adiacente alla proprio camera da letto, in modo da poter continuare i propri lavori a casa.
+Per fare ciò, dovremmo alzare un muro all'interno della camera da letto, che con una porta posta in questo muro, ci collegherà allo studio. 
