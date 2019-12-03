@@ -11,7 +11,7 @@ Inoltre vorrei ottimizzare gli spazi. Avrei bisogno dello spazio per creare un p
 * Ambiente luminoso e accogliente
 * Spazio per gli ospiti 
 
-# Obbiettivi del progetto 
+# [Obbiettivi del progetto ](https://github.com/Tutino-Marco-Peano-5C/GPORistrutturazioneAppartamento/wiki/Obbiettivi)
 
 ***
 
