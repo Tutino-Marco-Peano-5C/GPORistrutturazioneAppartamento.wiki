@@ -103,7 +103,7 @@ Si identificano le seguenti MILE STONE:
 * Cucina Installata
 * Completamento stesura pavimento
 * Completamento installazione porte e finestre
-* Completamento installazione Accessori
+
 
 
 
